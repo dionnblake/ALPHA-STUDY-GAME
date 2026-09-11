@@ -45,3 +45,6 @@ src-tauri/gen/
 # Local app artifacts (never commit)
 ai_study_game.db
 launch.log
+
+# graft's local graph cache — regenerable, not committed (run `graft build`).
+/graft/
